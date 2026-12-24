@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Revision Studio — Grade 12 | Hassan Al Ghamdi</title>
+<meta name="description" content="An interactive Grade 12 physics revision studio: photons and light, magnetism, circuits and capacitors. Simple explanations, clear diagrams, timed practice with instant feedback and mistake review. Created by Dr. Mohamed Hamdy.">
+<meta name="theme-color" content="#0E2A4D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E2A4D'/><text x='50' y='66' font-size='46' font-family='Georgia' fill='%23D9B65A' text-anchor='middle'>P</text></svg>">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brandline">
+      <span class="mono">MH</span>
+      <span class="kicker">Grade 12 · International Section · Physics</span>
+    </div>
+    <h1>Physics <em>Revision</em> Studio</h1>
+    <p class="hero-sub">Four topics, one place: photons and light, magnetism, electric circuits and capacitors. Every idea explained simply first, then practised with timed questions, instant feedback and a review of your own mistakes.</p>
+    <div class="hero-meta">
+      <span class="pill">Student <b>Hassan Al Ghamdi</b></span>
+      <span class="pill">Grade <b>12</b></span>
+      <span class="pill gold">4 topics · 5 practice sets · 100+ questions</span>
+    </div>
+    <div class="sig">Created by <b>Dr. Mohamed Hamdy</b></div>
+  </div>
+</header>
+
+<nav class="tabs" id="nav">
+  <div class="wrap">
+    <button data-tab="home" class="on">Overview</button>
+    <button data-tab="ch1">1 · Photons &amp; Light</button>
+    <button data-tab="ch2">2 · Quiz #2</button>
+    <button data-tab="ch3">3 · Circuits &amp; Magnetism</button>
+    <button data-tab="ch4">4 · Worksheet #9</button>
+    <button data-tab="formulas">Formula Sheet</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= HOME ================= -->
+<section class="panel on" id="home">
+  <div class="eyebrow">Start here</div>
+  <h2 class="sec">Your revision map</h2>
+  <p class="lead">Work through the topics in order, or jump straight to the part you need. Each topic opens with a short explanation and a diagram, and closes with practice: the timer runs, every answer is marked the moment you pick it, and anything you miss comes back in a mistake review at the end.</p>
+
+  <div class="grid two">
+    <a class="chap" href="#ch1" data-go="ch1">
+      <div class="ring" data-ring="ch1"><span>0%</span></div>
+      <div class="n">TOPIC 01</div>
+      <h3>Photons &amp; Light</h3>
+      <p>Photon energy, the photoelectric effect, Rutherford, black-body radiation, spectra, semiconductors, band theory and energy levels.</p>
+      <div class="go">23 questions &nbsp;→</div>
+    </a>
+    <a class="chap" href="#ch2" data-go="ch2">
+      <div class="ring" data-ring="ch2"><span>0%</span></div>
+      <div class="n">TOPIC 02</div>
+      <h3>Quiz #2 — Magnetism, Circuits, Capacitors</h3>
+      <p>The full quiz: true or false, twenty-four multiple choice, and eleven problems — every one with its model answer underneath.</p>
+      <div class="go">42 questions &nbsp;→</div>
+    </a>
+    <a class="chap" href="#ch3" data-go="ch3">
+      <div class="ring" data-ring="ch3"><span>0%</span></div>
+      <div class="n">TOPIC 03</div>
+      <h3>Circuits &amp; Magnetism — the full explanation</h3>
+      <p>Series and parallel in depth, magnetic field of a wire, a loop and a solenoid, force on a moving charge, capacitors, effective current.</p>
+      <div class="go">5 practice sets &nbsp;→</div>
+    </a>
+    <a class="chap" href="#ch4" data-go="ch4">
+      <div class="ring" data-ring="ch4"><span>0%</span></div>
+      <div class="n">TOPIC 04</div>
+      <h3>Worksheet #9</h3>
+      <p>The three magnetic laws in one table, the whole first part solved step by step, then the rest of the sheet as practice.</p>
+      <div class="go">36 questions &nbsp;→</div>
+    </a>
+  </div>
+
+  <div class="lesson" style="margin-top:26px">
+    <h3><span class="num">HOW</span> How to use this studio</h3>
+    <ul>
+      <li><b>Read the short explanation first.</b> Each one is a single idea, one diagram, one formula — nothing extra.</li>
+      <li><b>Then open the practice.</b> The timer starts when you do; answer at your own speed, but keep an eye on the clock. Exam pace is about one minute per mark.</li>
+      <li><b>Wrong answers come back.</b> At the end you get a mistake review: the question, what you chose, the right answer and why. Retry only the ones you missed.</li>
+      <li><b>Problems are worked, not guessed.</b> Every problem has a model answer with the steps, in the same card, so you can try first and check immediately.</li>
+    </ul>
+    <div class="ar"><b>بالعربي:</b> اقرأ الشرح القصير الأول، بعد كده ادخل التدريب. كل سؤال بيتصحح فورًا، وفي الآخر بتشوف أخطاءك مع الإجابة الصح وسببها.</div>
+  </div>
+</section>
+
+<!-- ================= CHAPTER 1 ================= -->
+<section class="panel" id="ch1">
+  <div class="eyebrow">Topic 01 · Final exam revision, part 1</div>
+  <h2 class="sec">Photons &amp; Light</h2>
+  <p class="lead">Nine ideas that cover the whole first revision sheet: the photon, the photoelectric effect, Rutherford's atom, black-body radiation, spectra, semiconductors, band theory, energy levels, and the electromagnetic spectrum.</p>
+
+  <div class="lesson">
+    <h3><span class="num">01</span> The energy of a photon</h3>
+    <p>Light is delivered in packets called <b>photons</b>. The energy of one photon depends only on its frequency.</p>
+    <span class="formula">E = h f <small>h = 6.63 × 10⁻³⁴ J·s</small></span>
+    <span class="formula">E = h c / λ <small>c = 3 × 10⁸ m/s</small></span>
+    <ul>
+      <li><b>Units:</b> energy is usually in joules (J) or electron-volts (eV). <b>1 eV = 1.602 × 10⁻¹⁹ J</b>.</li>
+      <li>From eV to J: multiply by 1.602 × 10⁻¹⁹. From J to eV: divide by the same number.</li>
+      <li>Because <b>f</b> and <b>λ</b> are inversely related, a <b>shorter wavelength</b> means a <b>more energetic</b> photon: ultraviolet carries more energy per photon than infrared.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 160" role="img" aria-label="A photon shown as a wave with its wavelength marked">
+        <defs><marker id="a1" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#0E2A4D"/></marker></defs>
+        <line x1="20" y1="88" x2="400" y2="88" stroke="#DCD3BF" stroke-width="1"/>
+        <path d="M30,88 C50,48 70,48 90,88 C110,128 130,128 150,88 C170,48 190,48 210,88 C230,128 250,128 270,88 C290,48 310,48 330,88 C350,128 370,128 390,88" fill="none" stroke="#0E2A4D" stroke-width="3" stroke-linecap="round"/>
+        <line x1="30" y1="128" x2="390" y2="128" stroke="#B08A2E" stroke-width="1.5" marker-end="url(#a1)"/>
+        <line x1="30" y1="132" x2="150" y2="132" stroke="#B08A2E" stroke-width="3"/>
+        <text x="86" y="150" font-size="12" fill="#B08A2E" font-weight="700" text-anchor="middle">λ (wavelength)</text>
+        <text x="215" y="40" font-size="13" fill="#0E2A4D" font-weight="700">one photon · energy E = h f</text>
+        <text x="215" y="58" font-size="11.5" fill="#6B7684">higher f → shorter λ → more energy</text>
+      </svg>
+      <figcaption>One photon is one wave-train. Its energy is set by its frequency, not by how bright the light is.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> طاقة الفوتون = ثابت بلانك × التردد. الطول الموجي الأقصر = طاقة أكبر.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">02</span> The photoelectric effect</h3>
+    <p>When light of a high enough frequency falls on a metal, electrons leave the surface. This is the <b>photoelectric effect</b>, and it is the evidence that light behaves as a <b>particle</b>.</p>
+    <ul>
+      <li><b>Condition:</b> the light frequency must exceed the metal's <b>threshold frequency</b> f<sub>T</sub>. Below it, nothing happens — however bright the light is.</li>
+      <li>The minimum energy needed to pull an electron out is the <b>work function</b> φ = h f<sub>T</sub>. It must be in joules.</li>
+      <li>The electron leaves with at most the energy left over:</li>
+    </ul>
+    <span class="formula">KE<sub>max</sub> = h f − φ</span>
+    <ul>
+      <li>If h f &lt; φ, there is no emission (KE<sub>max</sub> would be negative).</li>
+      <li>Brighter light means <b>more</b> electrons per second, not faster ones. The speed depends on frequency only.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 210" role="img" aria-label="Light striking a metal plate and electrons leaving the surface">
+        <defs><marker id="a2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#B08A2E"/></marker>
+        <marker id="a2b" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#A63A2E"/></marker></defs>
+        <rect x="60" y="150" width="300" height="14" rx="4" fill="#0E2A4D"/>
+        <rect x="60" y="164" width="300" height="10" rx="3" fill="#173E6E" opacity=".55"/>
+        <text x="210" y="196" font-size="11.5" fill="#6B7684" text-anchor="middle">metal surface (work function φ)</text>
+        <g stroke="#B08A2E" stroke-width="2.4" marker-end="url(#a2)">
+          <line x1="80" y1="30" x2="118" y2="86"/><line x1="130" y1="24" x2="160" y2="84"/><line x1="182" y1="30" x2="196" y2="86"/>
+        </g>
+        <text x="20" y="22" font-size="11.5" fill="#B08A2E" font-weight="700">light, f &gt; fT</text>
+        <g fill="#A63A2E">
+          <circle cx="230" cy="120" r="5"/><circle cx="270" cy="96" r="5"/><circle cx="310" cy="66" r="5"/><circle cx="250" cy="58" r="5"/>
+        </g>
+        <g stroke="#A63A2E" stroke-width="2" marker-end="url(#a2b)">
+          <line x1="235" y1="114" x2="244" y2="98"/><line x1="275" y1="90" x2="284" y2="74"/>
+          <line x1="315" y1="60" x2="324" y2="44"/><line x1="255" y1="52" x2="264" y2="36"/>
+        </g>
+        <text x="340" y="120" font-size="11.5" fill="#A63A2E" font-weight="700">electrons</text>
+        <text x="340" y="136" font-size="10.5" fill="#6B7684">KE ≤ hf − φ</text>
+      </svg>
+      <figcaption>One photon gives all its energy to one electron. What is left after escaping the metal is the electron's kinetic energy.</figcaption>
+    </figure>
+    <figure class="fig">
+      <svg viewBox="0 0 420 220" role="img" aria-label="Graph of maximum kinetic energy against frequency">
+        <defs><marker id="a3" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6B7684"/></marker></defs>
+        <line x1="50" y1="180" x2="400" y2="180" stroke="#6B7684" stroke-width="1.5" marker-end="url(#a3)"/>
+        <line x1="50" y1="180" x2="50" y2="20" stroke="#6B7684" stroke-width="1.5" marker-end="url(#a3)"/>
+        <text x="396" y="200" font-size="11.5" fill="#6B7684" text-anchor="end">frequency f</text>
+        <text x="20" y="30" font-size="11.5" fill="#6B7684">KE<tspan font-size="9" dy="3">max</tspan></text>
+        <line x1="50" y1="180" x2="200" y2="180" stroke="#B08A2E" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <line x1="200" y1="180" x2="370" y2="46" stroke="#0E2A4D" stroke-width="3.2"/>
+        <line x1="200" y1="180" x2="200" y2="196" stroke="#B08A2E" stroke-width="2"/>
+        <text x="200" y="212" font-size="11.5" fill="#B08A2E" text-anchor="middle" font-weight="700">fT = φ / h</text>
+        <text x="300" y="96" font-size="11.5" fill="#0E2A4D" font-weight="700">slope = h</text>
+        <circle cx="200" cy="180" r="4" fill="#B08A2E"/>
+        <text x="60" y="60" font-size="11" fill="#6B7684">no emission</text>
+        <text x="60" y="76" font-size="11" fill="#6B7684">below fT</text>
+      </svg>
+      <figcaption>KE<sub>max</sub> against f is a straight line. It crosses the axis at the threshold frequency, and its slope is Planck's constant.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> لو التردد أقل من تردد العتبة مفيش انبعاث إلكترونات، مهما زوّدنا شدة الضوء.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">03</span> Rutherford's gold-foil experiment</h3>
+    <p>Rutherford fired <b>alpha particles</b> (positive) at a very thin <b>gold foil</b> and watched where they went. Three results, three conclusions:</p>
+    <ul>
+      <li><b>Most particles passed straight through</b> → the atom is mostly empty space.</li>
+      <li><b>Some were deflected</b> by small angles → they passed near electrons (negative charges).</li>
+      <li><b>A few bounced almost straight back</b> → they hit something small, dense and positive in the centre: the <b>nucleus</b>.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 220" role="img" aria-label="Alpha particles fired at gold foil, most passing through and a few deflecting">
+        <defs><marker id="a4" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#6B7684"/></marker></defs>
+        <rect x="200" y="30" width="8" height="160" fill="#D9B65A" opacity=".85"/>
+        <text x="204" y="208" font-size="11" fill="#B08A2E" text-anchor="middle" font-weight="700">gold foil</text>
+        <g stroke="#6B7684" stroke-width="1.8" marker-end="url(#a4)">
+          <line x1="40" y1="110" x2="196" y2="110"/>
+          <line x1="40" y1="90" x2="196" y2="94"/>
+          <line x1="40" y1="130" x2="196" y2="126"/>
+        </g>
+        <g stroke="#6B7684" stroke-width="1.6" marker-end="url(#a4)" fill="none">
+          <path d="M208,110 L390,110"/>
+          <path d="M208,94 C260,94 300,80 360,60"/>
+          <path d="M208,126 C260,126 300,142 360,164"/>
+          <path d="M208,100 C230,84 240,52 214,34" stroke="#A63A2E" stroke-width="2.2"/>
+        </g>
+        <circle cx="204" cy="100" r="4" fill="#A63A2E"/>
+        <text x="18" y="70" font-size="11" fill="#6B7684">alpha source</text>
+        <text x="300" y="128" font-size="11" fill="#6B7684">most pass through</text>
+        <text x="300" y="46" font-size="11" fill="#6B7684">small deflection</text>
+        <text x="120" y="34" font-size="11" fill="#A63A2E" font-weight="700">few bounce back</text>
+      </svg>
+      <figcaption>Empty space with a tiny positive centre: that is the picture Rutherford's results forced.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> أغلب الجسيمات عدّت = الذرة معظمها فراغ. القليل ارتد = نواة صغيرة موجبة كثيفة.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">04</span> Black-body radiation</h3>
+    <p>A <b>black body</b> is a perfect absorber and a perfect emitter. A hot object's radiation does not stay spread evenly over all wavelengths — it forms a curve with a peak.</p>
+    <ul>
+      <li>As the temperature <b>rises</b>: the total energy rises, the frequency of the peak rises, and the wavelength of the peak <b>decreases</b>.</li>
+      <li>The curve gets taller and its peak moves to the left (shorter λ).</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 210" role="img" aria-label="Three black-body curves at increasing temperatures">
+        <defs><marker id="a5" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6B7684"/></marker></defs>
+        <line x1="46" y1="180" x2="400" y2="180" stroke="#6B7684" stroke-width="1.4" marker-end="url(#a5)"/>
+        <line x1="46" y1="180" x2="46" y2="18" stroke="#6B7684" stroke-width="1.4" marker-end="url(#a5)"/>
+        <text x="392" y="198" font-size="11" fill="#6B7684" text-anchor="end">wavelength λ</text>
+        <text x="18" y="28" font-size="11" fill="#6B7684">intensity</text>
+        <path d="M46,180 C120,176 150,120 190,120 C240,120 300,164 390,178" fill="none" stroke="#B08A2E" stroke-width="2.2"/>
+        <path d="M46,180 C110,172 130,86 168,86 C215,86 290,152 390,176" fill="none" stroke="#173E6E" stroke-width="2.4"/>
+        <path d="M46,180 C100,166 112,44 140,44 C185,44 275,142 390,174" fill="none" stroke="#0E2A4D" stroke-width="2.8"/>
+        <text x="196" y="112" font-size="11" fill="#B08A2E" font-weight="700">T₁</text>
+        <text x="172" y="76" font-size="11" fill="#173E6E" font-weight="700">T₂</text>
+        <text x="142" y="34" font-size="11" fill="#0E2A4D" font-weight="700">T₃ &gt; T₂ &gt; T₁</text>
+        <g stroke="#B08A2E" stroke-width="1" stroke-dasharray="3 3"><line x1="190" y1="120" x2="190" y2="180"/></g>
+        <g stroke="#0E2A4D" stroke-width="1" stroke-dasharray="3 3"><line x1="140" y1="44" x2="140" y2="180"/></g>
+        <text x="118" y="196" font-size="10.5" fill="#6B7684">hotter → peak shifts left</text>
+      </svg>
+      <figcaption>Hotter bodies radiate more at every wavelength, and their brightest wavelength is shorter.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> مع ارتفاع الحرارة: الطاقة والتردد يزيدوا، والطول الموجي يقل.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">05</span> Emission and absorption spectra</h3>
+    <p>Atoms only accept and release particular amounts of energy, so their light comes in <b>lines</b>.</p>
+    <ul>
+      <li><b>Emission spectrum:</b> a hot gas gives bright coloured lines on a dark background. It happens when an electron <b>drops down</b> from a higher level to a lower one. During emission: <b>f increases, E increases, λ decreases</b>.</li>
+      <li><b>Absorption spectrum:</b> white light passing through a cooler gas leaves dark lines where the gas took energy. It happens when an electron <b>jumps up</b>. During absorption: <b>f decreases, E decreases, λ increases</b>.</li>
+      <li>The lines sit at the same wavelengths in both — the same gaps between the same levels.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 180" role="img" aria-label="Continuous spectrum, emission line spectrum and absorption line spectrum">
+        <defs>
+          <linearGradient id="g6" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#7A1F3D"/><stop offset=".18" stop-color="#A63A2E"/><stop offset=".36" stop-color="#D9A227"/>
+            <stop offset=".5" stop-color="#3E7A45"/><stop offset=".64" stop-color="#2A6E8F"/><stop offset=".8" stop-color="#2B3F86"/><stop offset="1" stop-color="#4A2A6E"/>
+          </linearGradient>
+        </defs>
+        <rect x="30" y="26" width="360" height="20" rx="3" fill="url(#g6)"/>
+        <text x="30" y="18" font-size="11" fill="#6B7684">white light — continuous</text>
+        <rect x="30" y="76" width="360" height="20" rx="3" fill="#101820"/>
+        <g fill="#F4D06F"><rect x="86" y="76" width="5" height="20"/><rect x="128" y="76" width="5" height="20"/><rect x="176" y="76" width="6" height="20"/><rect x="252" y="76" width="5" height="20"/><rect x="300" y="76" width="4" height="20"/></g>
+        <text x="30" y="68" font-size="11" fill="#6B7684">emission — bright lines on black</text>
+        <rect x="30" y="126" width="360" height="20" rx="3" fill="url(#g6)"/>
+        <g fill="#101820"><rect x="86" y="126" width="5" height="20"/><rect x="128" y="126" width="5" height="20"/><rect x="176" y="126" width="6" height="20"/><rect x="252" y="126" width="5" height="20"/><rect x="300" y="126" width="4" height="20"/></g>
+        <text x="30" y="118" font-size="11" fill="#6B7684">absorption — dark lines on colour</text>
+        <text x="210" y="166" font-size="10.5" fill="#B08A2E" text-anchor="middle">the lines fall at exactly the same wavelengths</text>
+      </svg>
+      <figcaption>A hot gas writes its lines in colour; a cool gas in front of a hot source cuts the same lines out.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> الانبعاث = نزول الإلكترون (طاقة أكبر، تردد أعلى، طول موجي أقل). الامتصاص = صعود الإلكترون.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">06</span> Diodes and transistors</h3>
+    <p>Both are made of <b>semiconductors</b>, and both control current without any moving parts.</p>
+    <ul>
+      <li><b>Diode:</b> allows current in <b>one direction only</b>. Two states: <b>forward bias</b> (current flows, low resistance) and <b>reverse bias</b> (blocks, high resistance).</li>
+      <li><b>Transistor:</b> used to <b>amplify</b> signals and as an electronic <b>switch</b>. Three regions — <b>base</b> (the control), <b>collector</b>, <b>emitter</b>. Two types: <b>NPN</b> and <b>PNP</b>.</li>
+      <li>A small current into the base controls a large current from collector to emitter. That is the whole idea of amplification.</li>
+    </ul>
+    <figure class="fig">
+      <div class="fig-row">
+        <svg viewBox="0 0 200 170" role="img" aria-label="Diode in forward bias">
+          <text x="100" y="16" font-size="11.5" fill="#1B7A4E" text-anchor="middle" font-weight="700">forward bias — flows</text>
+          <line x1="20" y1="90" x2="70" y2="90" stroke="#0E2A4D" stroke-width="2.4"/>
+          <path d="M70,70 L70,110 L104,90 Z" fill="#0E2A4D"/>
+          <line x1="104" y1="70" x2="104" y2="110" stroke="#0E2A4D" stroke-width="4"/>
+          <line x1="104" y1="90" x2="180" y2="90" stroke="#0E2A4D" stroke-width="2.4"/>
+          <path d="M130,74 L142,90 L130,106" fill="none" stroke="#1B7A4E" stroke-width="2.4"/>
+          <text x="100" y="140" font-size="10.5" fill="#6B7684" text-anchor="middle">long leg → + , short leg → −</text>
+        </svg>
+        <svg viewBox="0 0 200 170" role="img" aria-label="Diode in reverse bias">
+          <text x="100" y="16" font-size="11.5" fill="#A63A2E" text-anchor="middle" font-weight="700">reverse bias — blocked</text>
+          <line x1="20" y1="90" x2="70" y2="90" stroke="#0E2A4D" stroke-width="2.4"/>
+          <path d="M70,70 L70,110 L104,90 Z" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>
+          <line x1="104" y1="70" x2="104" y2="110" stroke="#0E2A4D" stroke-width="4"/>
+          <line x1="104" y1="90" x2="180" y2="90" stroke="#0E2A4D" stroke-width="2.4" stroke-dasharray="5 4"/>
+          <g stroke="#A63A2E" stroke-width="2.4"><line x1="150" y1="78" x2="164" y2="102"/><line x1="164" y1="78" x2="150" y2="102"/></g>
+          <text x="100" y="140" font-size="10.5" fill="#6B7684" text-anchor="middle">almost no current</text>
+        </svg>
+      </div>
+      <div class="fig-row">
+        <svg viewBox="0 0 200 170" role="img" aria-label="NPN transistor symbol">
+          <text x="100" y="16" font-size="11.5" fill="#0E2A4D" text-anchor="middle" font-weight="700">NPN</text>
+          <line x1="70" y1="55" x2="70" y2="115" stroke="#0E2A4D" stroke-width="4"/>
+          <line x1="20" y1="85" x2="70" y2="85" stroke="#0E2A4D" stroke-width="2.4"/>
+          <line x1="70" y1="70" x2="130" y2="40" stroke="#0E2A4D" stroke-width="2.4"/>
+          <line x1="70" y1="100" x2="130" y2="130" stroke="#0E2A4D" stroke-width="2.4"/>
+          <path d="M118,124 L132,131 L120,140" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>
+          <text x="34" y="78" font-size="10.5" fill="#6B7684">base</text>
+          <text x="136" y="42" font-size="10.5" fill="#6B7684">collector</text>
+          <text x="136" y="140" font-size="10.5" fill="#6B7684">emitter</text>
+          <text x="100" y="162" font-size="10" fill="#6B7684" text-anchor="middle">arrow points out</text>
+        </svg>
+        <svg viewBox="0 0 200 170" role="img" aria-label="PNP transistor symbol">
+          <text x="100" y="16" font-size="11.5" fill="#0E2A4D" text-anchor="middle" font-weight="700">PNP</text>
+          <line x1="70" y1="55" x2="70" y2="115" stroke="#0E2A4D" stroke-width="4"/>
+          <line x1="20" y1="85" x2="70" y2="85" stroke="#0E2A4D" stroke-width="2.4"/>
+          <line x1="70" y1="70" x2="130" y2="40" stroke="#0E2A4D" stroke-width="2.4"/>
+          <line x1="70" y1="100" x2="130" y2="130" stroke="#0E2A4D" stroke-width="2.4"/>
+          <path d="M132,124 L118,131 L130,140" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>
+          <text x="34" y="78" font-size="10.5" fill="#6B7684">base</text>
+          <text x="136" y="42" font-size="10.5" fill="#6B7684">collector</text>
+          <text x="136" y="140" font-size="10.5" fill="#6B7684">emitter</text>
+          <text x="100" y="162" font-size="10" fill="#6B7684" text-anchor="middle">arrow points in</text>
+        </svg>
+      </div>
+      <figcaption>A diode is a one-way valve. A transistor is a valve whose opening is controlled by a small signal.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> الدايود يمرر التيار في اتجاه واحد. الترانزستور يكبر الإشارة أو يشتغل مفتاح.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">07</span> Band theory of solids</h3>
+    <p>In a solid, electron energies sit in <b>bands</b> separated by a <b>forbidden gap</b> that electrons cannot occupy.</p>
+    <ul>
+      <li><b>Valence band:</b> the highest band that is full — its electrons are not free to move.</li>
+      <li><b>Conduction band:</b> the band above it — electrons here are <b>free</b> and carry current.</li>
+      <li><b>Conductor:</b> the gap is zero (the bands overlap) → current flows easily.</li>
+      <li><b>Insulator:</b> gap is large, about <b>3–15 eV</b> → electrons cannot jump it.</li>
+      <li><b>Semiconductor:</b> gap is small, about <b>1–3 eV</b> → heat or light can lift electrons across.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 210" role="img" aria-label="Band diagrams for a conductor, a semiconductor and an insulator">
+        <g font-size="11" fill="#6B7684" text-anchor="middle">
+          <text x="70" y="24">conductor</text><text x="210" y="24">semiconductor</text><text x="350" y="24">insulator</text>
+        </g>
+        <rect x="30" y="60" width="80" height="26" rx="4" fill="#0E2A4D"/>
+        <rect x="30" y="86" width="80" height="26" rx="4" fill="#173E6E"/>
+        <text x="70" y="128" font-size="10.5" fill="#1B7A4E" text-anchor="middle" font-weight="700">gap = 0</text>
+        <rect x="170" y="46" width="80" height="24" rx="4" fill="#0E2A4D"/>
+        <rect x="170" y="86" width="80" height="24" rx="4" fill="#173E6E"/>
+        <line x1="160" y1="70" x2="160" y2="86" stroke="#B08A2E" stroke-width="1.4"/>
+        <line x1="260" y1="70" x2="260" y2="86" stroke="#B08A2E" stroke-width="1.4"/>
+        <text x="210" y="82" font-size="10.5" fill="#B08A2E" text-anchor="middle" font-weight="700">1–3 eV</text>
+        <rect x="310" y="40" width="80" height="22" rx="4" fill="#0E2A4D"/>
+        <rect x="310" y="110" width="80" height="22" rx="4" fill="#173E6E"/>
+        <line x1="300" y1="62" x2="300" y2="110" stroke="#B08A2E" stroke-width="1.4"/>
+        <line x1="400" y1="62" x2="400" y2="110" stroke="#B08A2E" stroke-width="1.4"/>
+        <text x="350" y="90" font-size="10.5" fill="#B08A2E" text-anchor="middle" font-weight="700">3–15 eV</text>
+        <text x="70" y="160" font-size="10" fill="#6B7684" text-anchor="middle">bands overlap</text>
+        <text x="210" y="160" font-size="10" fill="#6B7684" text-anchor="middle">small gap</text>
+        <text x="350" y="160" font-size="10" fill="#6B7684" text-anchor="middle">large gap</text>
+        <g font-size="10" fill="#6B7684"><text x="30" y="182">dark band = conduction band (free electrons)</text><text x="30" y="198">light band = valence band (no free electrons)</text></g>
+      </svg>
+      <figcaption>The size of the forbidden gap decides whether a material conducts, semiconducts or insulates.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> فجوة صفر = موصل، ١–٣ إلكترون فولت = شبه موصل، ٣–١٥ = عازل.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">08</span> Energy levels and spectral series</h3>
+    <p>An electron in a hydrogen atom can only sit on fixed levels. The energy of a level is:</p>
+    <span class="formula">E<sub>n</sub> = −13.6 / n² eV <small>n = 1, 2, 3 …</small></span>
+    <span class="formula">ΔE = E<sub>f</sub> − E<sub>i</sub> = h f <small>the photon carries exactly this gap</small></span>
+    <p>The series are named by the level the electron <b>lands on</b>:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Series</th><th>Electron drops to</th><th>Region</th></tr></thead>
+        <tbody>
+          <tr><td><b>Lyman</b></td><td>n = 1</td><td>Ultraviolet (UV)</td></tr>
+          <tr><td><b>Balmer</b></td><td>n = 2</td><td>Visible (VL) — the one you see</td></tr>
+          <tr><td><b>Paschen</b></td><td>n = 3</td><td>Infrared (IR)</td></tr>
+          <tr><td><b>Brackett</b></td><td>n = 4</td><td>Infrared, longer λ</td></tr>
+          <tr><td><b>Pfund</b></td><td>n = 5</td><td>Infrared, longest λ</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure class="fig">
+      <svg viewBox="0 0 420 230" role="img" aria-label="Hydrogen energy levels with Lyman, Balmer and Paschen transitions">
+        <g stroke="#0E2A4D" stroke-width="2.2">
+          <line x1="40" y1="196" x2="150" y2="196"/><line x1="40" y1="120" x2="150" y2="120"/>
+          <line x1="40" y1="82" x2="150" y2="82"/><line x1="40" y1="62" x2="150" y2="62"/><line x1="40" y1="50" x2="150" y2="50"/>
+        </g>
+        <g font-size="11" fill="#0E2A4D" font-weight="600">
+          <text x="156" y="200">n = 1</text><text x="156" y="124">n = 2</text><text x="156" y="86">n = 3</text><text x="156" y="66">n = 4</text><text x="156" y="54">n = 5</text>
+        </g>
+        <g font-size="10" fill="#6B7684"><text x="16" y="200">−13.6</text><text x="20" y="124">−3.4</text><text x="20" y="86">−1.51</text><text x="20" y="66">−0.85</text></g>
+        <g stroke="#7B4FA0" stroke-width="2" fill="none" marker-end="url(#a7)">
+          <line x1="230" y1="50" x2="230" y2="112"/><line x1="250" y1="62" x2="250" y2="112"/><line x1="270" y1="82" x2="270" y2="112"/>
+        </g>
+        <text x="250" y="140" font-size="10.5" fill="#7B4FA0" text-anchor="middle" font-weight="700">Lyman → UV</text>
+        <g stroke="#B08A2E" stroke-width="2" fill="none" marker-end="url(#a7)">
+          <line x1="320" y1="50" x2="320" y2="116"/><line x1="340" y1="62" x2="340" y2="116"/><line x1="360" y1="82" x2="360" y2="116"/>
+        </g>
+        <text x="340" y="140" font-size="10.5" fill="#B08A2E" text-anchor="middle" font-weight="700">Balmer → visible</text>
+        <g stroke="#1B7A4E" stroke-width="2" fill="none" marker-end="url(#a7)"><line x1="390" y1="50" x2="390" y2="78"/></g>
+        <text x="390" y="98" font-size="10" fill="#1B7A4E" text-anchor="middle" font-weight="700">Paschen</text>
+        <defs><marker id="a7" markerWidth="8" markerHeight="8" refX="4" refY="6" orient="auto"><path d="M0,0 L8,0 L4,8 z" fill="#6B7684"/></marker></defs>
+        <text x="210" y="222" font-size="10.5" fill="#6B7684" text-anchor="middle">longer arrow = bigger energy gap = higher frequency photon</text>
+      </svg>
+      <figcaption>Every arrow down produces one photon. The bigger the drop, the more energetic the light.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> اسم المتسلسلة على حسب المستوى اللي الإلكترون بينزل عليه: ١ لايمان، ٢ بالمر، ٣ باشن.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">09</span> LASER and the electromagnetic spectrum</h3>
+    <ul>
+      <li><b>LASER light</b> is <b>monochromatic</b> (one wavelength), <b>directed</b> (a narrow beam), <b>coherent</b> (waves in step) and high energy.</li>
+      <li>In the EM spectrum, <b>radio</b> has the longest wavelength and the lowest frequency; <b>gamma</b> has the shortest wavelength and the highest frequency.</li>
+      <li><b>All</b> EM waves travel at the same speed in a vacuum: c = 3 × 10⁸ m/s.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 150" role="img" aria-label="The electromagnetic spectrum from radio to gamma">
+        <defs><linearGradient id="g9" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#7A1F3D"/><stop offset=".2" stop-color="#A63A2E"/><stop offset=".4" stop-color="#D9A227"/>
+          <stop offset=".58" stop-color="#3E7A45"/><stop offset=".74" stop-color="#2A6E8F"/><stop offset=".88" stop-color="#2B3F86"/><stop offset="1" stop-color="#4A2A6E"/>
+        </linearGradient></defs>
+        <rect x="20" y="46" width="380" height="34" rx="5" fill="url(#g9)"/>
+        <g font-size="9.5" fill="#fff" text-anchor="middle" font-weight="600">
+          <text x="48" y="68">radio</text><text x="104" y="68">micro</text><text x="160" y="68">IR</text><text x="214" y="68">visible</text>
+          <text x="268" y="68">UV</text><text x="322" y="68">X-ray</text><text x="372" y="68">gamma</text>
+        </g>
+        <g stroke="#6B7684" stroke-width="1.4" fill="none">
+          <line x1="20" y1="96" x2="400" y2="96"/><line x1="20" y1="90" x2="20" y2="102"/><line x1="400" y1="90" x2="400" y2="102"/>
+        </g>
+        <text x="20" y="118" font-size="10.5" fill="#6B7684">long λ · low f · low energy</text>
+        <text x="400" y="118" font-size="10.5" fill="#6B7684" text-anchor="end">short λ · high f · high energy</text>
+        <text x="210" y="34" font-size="11.5" fill="#0E2A4D" text-anchor="middle" font-weight="700">every band travels at the same speed c = 3 × 10⁸ m/s</text>
+        <text x="210" y="138" font-size="10.5" fill="#B08A2E" text-anchor="middle">visible light is only a very thin slice in the middle</text>
+      </svg>
+      <figcaption>Wavelength falls and energy rises as you move left to right; the speed never changes.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> الراديو أطول طول موجي وأقل تردد، وجاما أقصر طول موجي وأعلى تردد، والسرعة واحدة للكل.</div>
+  </div>
+
+  <div class="quizbox" data-quiz="c1"></div>
+</section>
+
+<!-- ================= CHAPTER 2 ================= -->
+<section class="panel" id="ch2">
+  <div class="eyebrow">Topic 02 · Quiz #2 revision</div>
+  <h2 class="sec">Magnetism, Circuits &amp; Capacitors</h2>
+  <p class="lead">This is the whole quiz, kept exactly as it was written: seven true-or-false, twenty-four multiple choice and eleven problems. Read the four short recaps first, then take each part. Every problem has its full model answer in the same card — try it, then open it and compare.</p>
+
+  <div class="grid two">
+    <div class="lesson" style="margin:0">
+      <h3><span class="num">R1</span> Magnets</h3>
+      <ul>
+        <li>Every magnet has <b>two poles</b>, north and south. Cut it and you get two complete magnets — a single pole never exists.</li>
+        <li><b>Like poles repel, unlike poles attract.</b></li>
+        <li>Magnets attract <b>iron, nickel and cobalt</b> — not aluminium, rubber or plastic.</li>
+        <li><b>Electromagnets</b> are temporary: the field exists only while current flows.</li>
+        <li>Field lines leave the north pole, enter the south pole, and <b>never cross</b>. The field is the region where the magnetic force acts.</li>
+        <li>Units: magnetic field <b>B</b> in <b>tesla (T)</b>; magnetic flux <b>Φ</b> in <b>weber (Wb)</b>.</li>
+      </ul>
+      <div class="ar"><b>بالعربي:</b> قطبين دائمًا، المتشابه يتنافر، والمغناطيس بيجذب الحديد والنيكل والكوبالت بس.</div>
+    </div>
+    <div class="lesson" style="margin:0">
+      <h3><span class="num">R2</span> Capacitors</h3>
+      <span class="formula">C = Q / V <small>farad F</small></span>
+      <span class="formula">C = ε₀ A / d</span>
+      <span class="formula">U = ½ C V²</span>
+      <ul>
+        <li>Capacitance depends on the <b>area of the plates</b> and the <b>distance between them</b> — not on colour, mass or temperature.</li>
+        <li>A <b>dielectric</b> between the plates <b>increases</b> capacitance.</li>
+        <li>The energy stored is proportional to C, so doubling C doubles U (at the same voltage).</li>
+      </ul>
+      <div class="ar"><b>بالعربي:</b> السعة بتزيد لو مساحة الألواح زادت أو المسافة قلت، أو دخلنا عازل بين اللوحين.</div>
+    </div>
+  </div>
+
+  <div class="quizbox" data-quiz="c2tf"></div>
+  <div class="quizbox" data-quiz="c2mcq"></div>
+  <div class="quizbox" data-probs="c2p"></div>
+</section>
+
+<!-- ================= CHAPTER 3 ================= -->
+<section class="panel" id="ch3">
+  <div class="eyebrow">Topic 03 · The full explanation</div>
+  <h2 class="sec">Circuits &amp; Magnetism, explained</h2>
+  <p class="lead">The longest part of the revision, and the one that carries the most marks: how current behaves in series and parallel, where magnetic fields come from, how a moving charge is pushed, how a capacitor stores energy, and what "effective" current means.</p>
+
+  <div class="lesson">
+    <h3><span class="num">01</span> Series and parallel circuits</h3>
+    <p>In <b>series</b> there is one path, so every component gets the same current and they share the voltage. In <b>parallel</b> there are several paths, so every branch gets the full voltage and they share the current.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>&nbsp;</th><th>Series</th><th>Parallel</th></tr></thead>
+        <tbody>
+          <tr><td><b>Path</b></td><td>One path only</td><td>Several paths (branches)</td></tr>
+          <tr><td><b>Current</b></td><td>Same at every point</td><td>Divides between branches</td></tr>
+          <tr><td><b>Voltage</b></td><td>Divides between components</td><td>Same across every branch</td></tr>
+          <tr><td><b>Equivalent resistance</b></td><td>R<sub>eq</sub> = R₁ + R₂ + R₃</td><td>1/R<sub>eq</sub> = 1/R₁ + 1/R₂ + 1/R₃</td></tr>
+          <tr><td><b>If one part fails</b></td><td>The whole circuit stops</td><td>The other branches keep working</td></tr>
+          <tr><td><b>Used in</b></td><td>Switches, fuses, simple chains</td><td>House wiring, car headlights</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <span class="formula">V = I R <small>Ohm's law</small></span>
+    <span class="formula">R<sub>eq</sub> = R₁ + R₂ … <small>series</small></span>
+    <span class="formula">1/R<sub>eq</sub> = 1/R₁ + 1/R₂ … <small>parallel</small></span>
+    <div class="note"><span class="ico">◆</span><div><b>Two quick checks.</b> In series R<sub>eq</sub> is always <b>bigger</b> than the largest resistor. In parallel R<sub>eq</sub> is always <b>smaller</b> than the smallest resistor. If your answer breaks either rule, you have mixed the two formulas up.</div></div>
+    <figure class="fig">
+      <div class="fig-row">
+        <svg viewBox="0 0 220 180" role="img" aria-label="Series circuit with a battery and two resistors">
+          <rect x="40" y="30" width="140" height="110" rx="6" fill="none" stroke="#0E2A4D" stroke-width="2.2"/>
+          <g stroke="#B08A2E" stroke-width="4" fill="none">
+            <path d="M75,30 l6,-10 l8,20 l8,-20 l8,20 l8,-20 l6,10"/>
+            <path d="M75,140 l6,10 l8,-20 l8,20 l8,-20 l8,20 l6,-10"/>
+          </g>
+          <g stroke="#0E2A4D" stroke-width="2"><line x1="40" y1="74" x2="40" y2="96"/><line x1="32" y1="78" x2="48" y2="78"/><line x1="34" y1="88" x2="46" y2="88"/></g>
+          <text x="110" y="14" font-size="10.5" fill="#B08A2E" text-anchor="middle">R₁</text>
+          <text x="110" y="168" font-size="10.5" fill="#B08A2E" text-anchor="middle">R₂</text>
+          <text x="18" y="88" font-size="10.5" fill="#0E2A4D">V</text>
+          <text x="170" y="60" font-size="10.5" fill="#0E2A4D" font-weight="700">I same</text>
+          <text x="170" y="112" font-size="10.5" fill="#0E2A4D">everywhere</text>
+        </svg>
+        <svg viewBox="0 0 220 180" role="img" aria-label="Parallel circuit with a battery and two branches">
+          <rect x="30" y="30" width="160" height="110" rx="6" fill="none" stroke="#0E2A4D" stroke-width="2.2"/>
+          <line x1="110" y1="30" x2="110" y2="140" stroke="#0E2A4D" stroke-width="2.2"/>
+          <g stroke="#B08A2E" stroke-width="4" fill="none">
+            <path d="M104,60 l-8,0 l0,6 l16,0 l0,6 l-16,0 l0,6 l16,0 l0,6 l-16,0 l0,6 l8,0"/>
+            <path d="M152,60 l-8,0 l0,6 l16,0 l0,6 l-16,0 l0,6 l16,0 l0,6 l-16,0 l0,6 l8,0"/>
+          </g>
+          <g stroke="#0E2A4D" stroke-width="2"><line x1="30" y1="74" x2="30" y2="96"/><line x1="22" y1="78" x2="38" y2="78"/><line x1="24" y1="88" x2="36" y2="88"/></g>
+          <text x="110" y="70" font-size="10" fill="#B08A2E" text-anchor="middle">R₁</text>
+          <text x="158" y="70" font-size="10" fill="#B08A2E" text-anchor="middle">R₂</text>
+          <text x="12" y="88" font-size="10.5" fill="#0E2A4D">V</text>
+          <text x="52" y="160" font-size="10.5" fill="#0E2A4D">same V on each branch</text>
+        </svg>
+      </div>
+      <figcaption>One loop or several loops — that single difference gives every other rule.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> التوالي: تيار واحد وجهد مقسوم. التوازي: جهد واحد وتيار مقسوم، ولو فرع باظ الباقي شغال.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">02</span> The magnetic field of a current</h3>
+    <p>Every wire carrying a current has a magnetic field around it. The shape of the field depends on the shape of the wire, and the <b>right-hand rule</b> gives the direction every time.</p>
+    <ul>
+      <li><b>Straight wire:</b> the field lines are <b>circles</b> around the wire. Thumb along the current, curled fingers show the field direction.</li>
+      <li><b>Circular loop:</b> the field is concentrated at the centre. Curl your fingers along the current, your thumb points along the field inside the loop.</li>
+      <li><b>Solenoid</b> (a coil): the field inside is strong and almost uniform, like a bar magnet. Curl your fingers along the current in the turns, your thumb points to the north end.</li>
+    </ul>
+    <span class="formula">B = μ₀ I / 2πr <small>straight wire, r = distance</small></span>
+    <span class="formula">B = μ₀ I / 2R <small>centre of a loop, R = radius</small></span>
+    <span class="formula">B = μ₀ N I / L <small>solenoid, N turns over length L</small></span>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Source</th><th>Field shape</th><th>Formula</th><th>If you double the current</th></tr></thead>
+        <tbody>
+          <tr><td>Straight wire</td><td>Circles around the wire</td><td>B = μ₀I / 2πr</td><td>B doubles</td></tr>
+          <tr><td>Circular loop</td><td>Concentrated at the centre</td><td>B = μ₀I / 2R</td><td>B doubles</td></tr>
+          <tr><td>Solenoid</td><td>Uniform inside, like a bar magnet</td><td>B = μ₀NI / L</td><td>B doubles</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure class="fig">
+      <div class="fig-row">
+        <svg viewBox="0 0 220 170" role="img" aria-label="Magnetic field circles around a straight wire">
+          <line x1="110" y1="18" x2="110" y2="152" stroke="#0E2A4D" stroke-width="4"/>
+          <path d="M96,40 l0,-10 l14,5 z" fill="#0E2A4D" transform="rotate(180 103 35)"/>
+          <g fill="none" stroke="#B08A2E" stroke-width="2">
+            <ellipse cx="110" cy="52" rx="34" ry="11"/><ellipse cx="110" cy="86" rx="46" ry="15"/><ellipse cx="110" cy="124" rx="58" ry="19"/>
+          </g>
+          <text x="150" y="30" font-size="10.5" fill="#0E2A4D">I</text>
+          <text x="160" y="90" font-size="10.5" fill="#B08A2E">B</text>
+          <text x="110" y="164" font-size="10" fill="#6B7684" text-anchor="middle">field lines are circles</text>
+        </svg>
+        <svg viewBox="0 0 220 170" role="img" aria-label="Magnetic field of a solenoid">
+          <g stroke="#0E2A4D" stroke-width="2.4" fill="none">
+            <path d="M60,50 q10,-16 20,0 q10,16 20,0 q10,-16 20,0 q10,16 20,0 q10,-16 20,0"/>
+            <path d="M60,85 q10,-16 20,0 q10,16 20,0 q10,-16 20,0 q10,16 20,0 q10,-16 20,0"/>
+            <path d="M60,120 q10,-16 20,0 q10,16 20,0 q10,-16 20,0 q10,16 20,0 q10,-16 20,0"/>
+          </g>
+          <g stroke="#B08A2E" stroke-width="2" fill="none">
+            <path d="M70,85 L170,85"/><path d="M164,79 L172,85 L164,91"/>
+          </g>
+          <text x="120" y="76" font-size="10.5" fill="#B08A2E" text-anchor="middle">uniform B inside</text>
+          <text x="110" y="150" font-size="10" fill="#6B7684" text-anchor="middle">N turns over length L</text>
+        </svg>
+      </div>
+      <figcaption>Around a wire the field curls; inside a coil it runs straight down the axis.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> قاعدة اليد اليمنى: الإبهام مع التيار والأصابع بتلف في اتجاه المجال (أو العكس في الملف).</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">03</span> Force on a moving charge</h3>
+    <p>A charge moving through a magnetic field feels a force only when it is <b>not</b> moving along the field.</p>
+    <span class="formula">F = q v B sin θ</span>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Angle between v and B</th><th>sin θ</th><th>Force</th><th>Path</th></tr></thead>
+        <tbody>
+          <tr><td>0° or 180° (parallel or anti-parallel)</td><td>0</td><td><b>Zero</b></td><td>Straight line</td></tr>
+          <tr><td>30° / 60°</td><td>0.5 / 0.87</td><td>Part of the maximum</td><td>Helix</td></tr>
+          <tr><td>90° (perpendicular)</td><td>1</td><td><b>Maximum</b></td><td>Circle</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>The force is always <b>perpendicular</b> to both v and B — that is why a perpendicular charge goes round in a circle and its speed never changes.</li>
+      <li>Direction: right-hand rule for a <b>positive</b> charge; for an <b>electron</b>, reverse it.</li>
+      <li>If the velocity doubles, the force doubles. If B doubles, the force doubles.</li>
+    </ul>
+    <figure class="fig">
+      <div class="fig-row">
+        <svg viewBox="0 0 220 170" role="img" aria-label="A charge moving parallel to the field goes straight">
+          <g stroke="#9FB2C9" stroke-width="1.2" stroke-dasharray="4 4">
+            <line x1="30" y1="30" x2="30" y2="140"/><line x1="70" y1="30" x2="70" y2="140"/><line x1="110" y1="30" x2="110" y2="140"/><line x1="150" y1="30" x2="150" y2="140"/><line x1="190" y1="30" x2="190" y2="140"/>
+          </g>
+          <g fill="#9FB2C9" font-size="11"><text x="182" y="24">B</text></g>
+          <line x1="40" y1="85" x2="180" y2="85" stroke="#0E2A4D" stroke-width="3"/>
+          <circle cx="40" cy="85" r="7" fill="#A63A2E"/>
+          <text x="110" y="160" font-size="10.5" fill="#6B7684" text-anchor="middle">θ = 0° → F = 0, straight line</text>
+        </svg>
+        <svg viewBox="0 0 220 170" role="img" aria-label="A charge moving perpendicular to the field goes in a circle">
+          <g fill="#9FB2C9">
+            <circle cx="55" cy="45" r="2.5"/><circle cx="95" cy="45" r="2.5"/><circle cx="135" cy="45" r="2.5"/><circle cx="175" cy="45" r="2.5"/>
+            <circle cx="55" cy="85" r="2.5"/><circle cx="95" cy="85" r="2.5"/><circle cx="135" cy="85" r="2.5"/><circle cx="175" cy="85" r="2.5"/>
+            <circle cx="55" cy="125" r="2.5"/><circle cx="95" cy="125" r="2.5"/><circle cx="135" cy="125" r="2.5"/><circle cx="175" cy="125" r="2.5"/>
+          </g>
+          <circle cx="115" cy="85" r="38" fill="none" stroke="#B08A2E" stroke-width="2.4" stroke-dasharray="6 5"/>
+          <circle cx="115" cy="47" r="7" fill="#A63A2E"/>
+          <text x="186" y="40" font-size="10.5" fill="#9FB2C9">B into page</text>
+          <text x="110" y="160" font-size="10.5" fill="#6B7684" text-anchor="middle">θ = 90° → circular path</text>
+        </svg>
+      </div>
+      <figcaption>The force never speeds the charge up; it only turns it. Perpendicular field, perfect circle.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> القوة صفر لو الحركة موازية للمجال، وأقصى قيمة لو متعامدة، والمسار يبقى دايرة.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">04</span> Capacitors</h3>
+    <p>A capacitor stores charge on two plates separated by a gap. Its capacitance tells you how much charge it holds per volt.</p>
+    <span class="formula">C = Q / V <small>1 farad = 1 coulomb per volt</small></span>
+    <span class="formula">C = ε₀ A / d <small>parallel plates</small></span>
+    <span class="formula">U = ½ C V² = ½ Q V</span>
+    <ul>
+      <li><b>Increasing</b> capacitance: bigger plate area, smaller separation, or a <b>dielectric</b> between the plates.</li>
+      <li>Connected to a battery, the voltage is fixed: inserting a dielectric raises C and therefore raises the stored charge Q = CV.</li>
+      <li>Disconnected from the battery, the charge is fixed instead.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 190" role="img" aria-label="A parallel plate capacitor with field lines between the plates">
+        <rect x="120" y="40" width="12" height="110" rx="3" fill="#0E2A4D"/>
+        <rect x="288" y="40" width="12" height="110" rx="3" fill="#0E2A4D"/>
+        <g stroke="#B08A2E" stroke-width="1.6" stroke-dasharray="5 5">
+          <line x1="134" y1="60" x2="286" y2="60"/><line x1="134" y1="95" x2="286" y2="95"/><line x1="134" y1="130" x2="286" y2="130"/>
+        </g>
+        <text x="210" y="32" font-size="11" fill="#B08A2E" text-anchor="middle">uniform field E between the plates</text>
+        <text x="104" y="168" font-size="11" fill="#0E2A4D" text-anchor="middle" font-weight="700">+Q</text>
+        <text x="316" y="168" font-size="11" fill="#0E2A4D" text-anchor="middle" font-weight="700">−Q</text>
+        <line x1="120" y1="172" x2="288" y2="172" stroke="#6B7684" stroke-width="1.4"/>
+        <text x="204" y="186" font-size="10.5" fill="#6B7684" text-anchor="middle">area A, separation d</text>
+        <line x1="60" y1="95" x2="110" y2="95" stroke="#6B7684" stroke-width="2"/>
+        <text x="34" y="99" font-size="11" fill="#6B7684">V</text>
+      </svg>
+      <figcaption>Charge on the plates, voltage across them, capacitance as the ratio of the two.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> السعة = الشحنة ÷ الجهد. والعازل بين اللوحين يكبّر السعة.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">05</span> Effective current and effective voltage</h3>
+    <p>Alternating current swings between zero and a maximum. The <b>effective</b> (rms) value is the steady value that would deliver the same power.</p>
+    <span class="formula">I<sub>eff</sub> = 0.707 I<sub>max</sub></span>
+    <span class="formula">V<sub>eff</sub> = 0.707 V<sub>max</sub></span>
+    <ul>
+      <li>0.707 is 1/√2. Multiply the maximum by 0.707 to get the effective value; divide by 0.707 to go back.</li>
+      <li>The effective value is always <b>smaller</b> than the maximum.</li>
+    </ul>
+    <figure class="fig">
+      <svg viewBox="0 0 420 150" role="img" aria-label="A sine wave showing maximum and effective values">
+        <line x1="30" y1="75" x2="400" y2="75" stroke="#DCD3BF" stroke-width="1.2"/>
+        <path d="M30,75 C55,15 80,15 105,75 C130,135 155,135 180,75 C205,15 230,15 255,75 C280,135 305,135 330,75 C355,15 380,15 400,70" fill="none" stroke="#0E2A4D" stroke-width="2.6"/>
+        <line x1="30" y1="38" x2="400" y2="38" stroke="#B08A2E" stroke-width="1.4" stroke-dasharray="5 4"/>
+        <line x1="30" y1="63" x2="400" y2="63" stroke="#1B7A4E" stroke-width="1.4" stroke-dasharray="5 4"/>
+        <text x="402" y="36" font-size="10.5" fill="#B08A2E" text-anchor="end">max</text>
+        <text x="402" y="60" font-size="10.5" fill="#1B7A4E" text-anchor="end">0.707 max = effective</text>
+      </svg>
+      <figcaption>The effective value sits at 70.7% of the peak.</figcaption>
+    </figure>
+    <div class="ar"><b>بالعربي:</b> القيمة الفعالة = 0.707 × القيمة العظمى، وهي دائمًا أصغر.</div>
+  </div>
+
+  <div class="quizbox" data-quiz="c3circ"></div>
+  <div class="quizbox" data-quiz="c3field"></div>
+  <div class="quizbox" data-quiz="c3force"></div>
+  <div class="quizbox" data-quiz="c3cap"></div>
+  <div class="quizbox" data-probs="c3p"></div>
+</section>
+
+<!-- ================= CHAPTER 4 ================= -->
+<section class="panel" id="ch4">
+  <div class="eyebrow">Topic 04 · Worksheet #9</div>
+  <h2 class="sec">The three magnetic laws</h2>
+  <p class="lead">Almost every question on this sheet is one of three formulas. Learn which one belongs to which situation, and how to fix the direction, and the rest is arithmetic.</p>
+
+  <div class="lesson">
+    <h3><span class="num">01</span> One table for all three</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Situation</th><th>Formula</th><th>Use it when</th><th>Direction</th></tr></thead>
+        <tbody>
+          <tr><td>A <b>charge</b> moving in a field</td><td>F = q v B sin θ</td><td>You know the charge, its speed, the field and the angle</td><td>Right hand: fingers v, curl to B, thumb = force on a <b>positive</b> charge. Reverse for an electron.</td></tr>
+          <tr><td>A <b>current-carrying wire</b> in a field</td><td>F = B I L</td><td>The wire is perpendicular to the field and you know I and L</td><td>Fingers along I, curl to B, thumb = force</td></tr>
+          <tr><td>A <b>rod moving</b> through a field</td><td>emf = B L v</td><td>A conductor slides through a field and you want the induced emf</td><td>Right hand: v, then B, thumb = direction of induced current (positive charges pushed that way)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><span class="ico">◆</span><div><b>Two traps.</b> If the velocity (or the wire) is <b>parallel</b> to the field, sin θ = 0 and the force is <b>zero</b> — do not force a number out of the formula. And an electron's force points <b>opposite</b> to the positive-charge answer, every time.</div></div>
+    <div class="ar"><b>بالعربي:</b> شحنة متحركة F = qvB sinθ، سلك فيه تيار F = BIL، ساق بتتحرك emf = BLv. والإلكترون عكس الاتجاه.</div>
+  </div>
+
+  <div class="lesson">
+    <h3><span class="num">02</span> The first part, solved</h3>
+    <p>These four are the warm-up of the sheet, fully worked. Read the steps, then close them and try to reproduce them on paper.</p>
+  </div>
+
+  <div class="quizbox" data-probs="c4solved"></div>
+  <div class="quizbox" data-quiz="c4tf"></div>
+  <div class="quizbox" data-quiz="c4mcq"></div>
+  <div class="quizbox" data-probs="c4p"></div>
+</section>
+
+<!-- ================= FORMULAS ================= -->
+<section class="panel" id="formulas">
+  <div class="eyebrow">Everything on one page</div>
+  <h2 class="sec">Formula sheet</h2>
+  <p class="lead">Every formula used in the four topics, grouped the way the exam asks for them. Constants: h = 6.63 × 10⁻³⁴ J·s, c = 3 × 10⁸ m/s, e = 1.602 × 10⁻¹⁹ C, μ₀ = 4π × 10⁻⁷ T·m/A, ε₀ = 8.85 × 10⁻¹² F/m.</p>
+  <div class="fgrid">
+    <div class="fcard">
+      <h4>Photons</h4>
+      <span class="f">E = h f<small>energy of one photon</small></span>
+      <span class="f">E = h c / λ</span>
+      <span class="f">1 eV = 1.602 × 10⁻¹⁹ J</span>
+    </div>
+    <div class="fcard">
+      <h4>Photoelectric effect</h4>
+      <span class="f">KE<sub>max</sub> = h f − φ<small>φ = work function, in joules</small></span>
+      <span class="f">φ = h f<sub>T</sub><small>threshold frequency</small></span>
+    </div>
+    <div class="fcard">
+      <h4>Atomic levels</h4>
+      <span class="f">E<sub>n</sub> = −13.6 / n² eV</span>
+      <span class="f">ΔE = E<sub>f</sub> − E<sub>i</sub> = h f</span>
+      <span class="f">λ = c / f</span>
+    </div>
+    <div class="fcard">
+      <h4>Circuits</h4>
+      <span class="f">V = I R</span>
+      <span class="f">R<sub>eq</sub> = R₁ + R₂ + …<small>series</small></span>
+      <span class="f">1/R<sub>eq</sub> = 1/R₁ + 1/R₂ + …<small>parallel</small></span>
+    </div>
+    <div class="fcard">
+      <h4>Magnetic field</h4>
+      <span class="f">B = μ₀ I / 2πr<small>straight wire</small></span>
+      <span class="f">B = μ₀ I / 2R<small>centre of a loop</small></span>
+      <span class="f">B = μ₀ N I / L<small>solenoid</small></span>
+    </div>
+    <div class="fcard">
+      <h4>Magnetic force</h4>
+      <span class="f">F = q v B sin θ</span>
+      <span class="f">F = B I L<small>wire, perpendicular</small></span>
+      <span class="f">emf = B L v<small>rod moving through a field</small></span>
+      <span class="f">F / L = μ₀ I₁ I₂ / 2πd<small>two parallel wires</small></span>
+    </div>
+    <div class="fcard">
+      <h4>Capacitors</h4>
+      <span class="f">C = Q / V<small>farad = coulomb / volt</small></span>
+      <span class="f">C = ε₀ A / d</span>
+      <span class="f">U = ½ C V² = ½ Q V</span>
+    </div>
+    <div class="fcard">
+      <h4>AC values</h4>
+      <span class="f">I<sub>eff</sub> = 0.707 I<sub>max</sub></span>
+      <span class="f">V<sub>eff</sub> = 0.707 V<sub>max</sub></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>Physics Revision Studio · Grade 12 · Hassan Al Ghamdi</div>
+    <div style="margin-top:8px">Created by <b>Dr. Mohamed Hamdy</b></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
