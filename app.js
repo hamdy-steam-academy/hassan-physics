@@ -83,71 +83,11 @@
 
   /* ---------------- circuit figures ---------------- */
   var FIGS = {
-    series15: '<svg viewBox="0 0 380 200" role="img" aria-label="Series circuit with five resistors and a 15 volt battery">' +
-      '<rect x="70" y="40" width="250" height="120" rx="8" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>' +
-      '<g stroke="#B08A2E" stroke-width="4" fill="none">' +
-      '<path d="M120,40 l8,-12 l10,24 l10,-24 l10,24 l10,-24 l8,12"/>' +
-      '<path d="M200,40 l8,-12 l10,24 l10,-24 l10,24 l10,-24 l8,12"/>' +
-      '<path d="M280,40 l8,-12 l10,24 l10,-24 l8,12"/>' +
-      '<path d="M120,160 l8,12 l10,-24 l10,24 l10,-24 l10,24 l8,-12"/>' +
-      '<path d="M250,160 l8,12 l10,-24 l10,24 l10,-24 l10,24 l8,-12"/></g>' +
-      '<g stroke="#0E2A4D" stroke-width="2"><line x1="70" y1="86" x2="70" y2="114"/><line x1="58" y1="92" x2="82" y2="92"/><line x1="62" y1="104" x2="78" y2="104"/></g>' +
-      '<text x="50" y="104" font-size="11" fill="#0E2A4D" font-weight="700">15 V</text>' +
-      '<g font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">' +
-      '<text x="150" y="26">R₁ = 4 Ω</text><text x="230" y="26">R₂ = 4 Ω</text><text x="300" y="26">R₃ = 2 Ω</text>' +
-      '<text x="150" y="190">R₄ = 3 Ω</text><text x="280" y="190">R₅ = 2 Ω</text></g></svg>',
-    par4x5: '<svg viewBox="0 0 380 200" role="img" aria-label="Four 5 ohm resistors in parallel across a 12 volt battery">' +
-      '<rect x="60" y="40" width="260" height="120" rx="8" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>' +
-      '<g stroke="#0E2A4D" stroke-width="2.4">' +
-      '<line x1="125" y1="40" x2="125" y2="160"/><line x1="185" y1="40" x2="185" y2="160"/><line x1="245" y1="40" x2="245" y2="160"/><line x1="305" y1="40" x2="305" y2="160"/></g>' +
-      '<g stroke="#B08A2E" stroke-width="4" fill="none">' +
-      '<path d="M119,70 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/>' +
-      '<path d="M179,70 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/>' +
-      '<path d="M239,70 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/>' +
-      '<path d="M299,70 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/></g>' +
-      '<g stroke="#0E2A4D" stroke-width="2"><line x1="60" y1="86" x2="60" y2="114"/><line x1="48" y1="92" x2="72" y2="92"/><line x1="52" y1="104" x2="68" y2="104"/></g>' +
-      '<text x="20" y="104" font-size="11" fill="#0E2A4D" font-weight="700">12 V</text>' +
-      '<g font-size="10.5" fill="#B08A2E" font-weight="700" text-anchor="middle">' +
-      '<text x="125" y="62">5 Ω</text><text x="185" y="62">5 Ω</text><text x="245" y="62">5 Ω</text><text x="305" y="62">5 Ω</text></g></svg>',
-    mixed3: '<svg viewBox="0 0 380 210" role="img" aria-label="Mixed circuit: R1 in series with a parallel pair, then R4">' +
-      '<rect x="70" y="40" width="240" height="130" rx="8" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>' +
-      '<g stroke="#B08A2E" stroke-width="4" fill="none">' +
-      '<path d="M130,40 l8,-12 l10,24 l10,-24 l10,24 l10,-24 l8,12"/>' +
-      '<path d="M130,170 l8,12 l10,-24 l10,24 l10,-24 l10,24 l8,-12"/>' +
-      '<path d="M300,80 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/>' +
-      '<path d="M340,80 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/></g>' +
-      '<g stroke="#0E2A4D" stroke-width="2.4" fill="none">' +
-      '<path d="M250,40 L250,80 L296,80"/><path d="M250,170 L250,130 L296,130"/>' +
-      '<path d="M352,80 L352,105 L310,105"/><line x1="310" y1="105" x2="310" y2="130"/></g>' +
-      '<g stroke="#0E2A4D" stroke-width="2"><line x1="70" y1="86" x2="70" y2="114"/><line x1="58" y1="92" x2="82" y2="92"/><line x1="62" y1="104" x2="78" y2="104"/></g>' +
-      '<text x="40" y="104" font-size="11" fill="#0E2A4D" font-weight="700">V</text>' +
-      '<g font-size="10.5" fill="#B08A2E" font-weight="700">' +
-      '<text x="152" y="26" text-anchor="middle">R₁ = 3 Ω</text>' +
-      '<text x="152" y="196" text-anchor="middle">R₄ = 1 Ω</text>' +
-      '<text x="326" y="74" text-anchor="middle">R₂ = 2 Ω</text>' +
-      '<text x="326" y="126" text-anchor="middle">R₃ = 2 Ω</text></g></svg>',
-    series3k: '<svg viewBox="0 0 380 200" role="img" aria-label="Series circuit: 3 kilo ohm, 10 kilo ohm and 5 kilo ohm on 9 volts">' +
-      '<rect x="70" y="45" width="250" height="110" rx="8" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>' +
-      '<g stroke="#B08A2E" stroke-width="4" fill="none">' +
-      '<path d="M110,45 l8,-12 l10,24 l10,-24 l10,24 l10,-24 l8,12"/>' +
-      '<path d="M270,65 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/>' +
-      '<path d="M110,155 l8,12 l10,-24 l10,24 l10,-24 l10,24 l8,-12"/></g>' +
-      '<g stroke="#0E2A4D" stroke-width="2"><line x1="70" y1="88" x2="70" y2="112"/><line x1="58" y1="94" x2="82" y2="94"/><line x1="62" y1="106" x2="78" y2="106"/></g>' +
-      '<text x="44" y="106" font-size="11" fill="#0E2A4D" font-weight="700">9 V</text>' +
-      '<g font-size="10.5" fill="#B08A2E" font-weight="700">' +
-      '<text x="140" y="30" text-anchor="middle">R₁ = 3 kΩ</text>' +
-      '<text x="296" y="100" text-anchor="middle">R₂ = 10 kΩ</text>' +
-      '<text x="140" y="186" text-anchor="middle">R₃ = 5 kΩ</text></g></svg>',
-    par100_200: '<svg viewBox="0 0 380 200" role="img" aria-label="Two resistors, 100 and 200 ohm, in parallel on 10 volts">' +
-      '<rect x="60" y="45" width="250" height="110" rx="8" fill="none" stroke="#0E2A4D" stroke-width="2.4"/>' +
-      '<line x1="200" y1="45" x2="200" y2="155" stroke="#0E2A4D" stroke-width="2.4"/>' +
-      '<g stroke="#B08A2E" stroke-width="4" fill="none">' +
-      '<path d="M194,75 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/>' +
-      '<path d="M254,75 l12,0 l0,10 l-12,0 l0,10 l12,0 l0,10 l-12,0"/></g>' +
-      '<g stroke="#0E2A4D" stroke-width="2"><line x1="60" y1="88" x2="60" y2="112"/><line x1="48" y1="94" x2="72" y2="94"/><line x1="52" y1="106" x2="68" y2="106"/></g>' +
-      '<text x="20" y="106" font-size="11" fill="#0E2A4D" font-weight="700">10 V</text>' +
-      '<g font-size="10.5" fill="#B08A2E" font-weight="700" text-anchor="middle">' +
-      '<text x="200" y="66">R₁ = 100 Ω</text><text x="260" y="66">R₂ = 200 Ω</text></g></svg>'
+    series15: '<svg viewBox="0 0 380 200" role="img" aria-label="Series circuit with five resistors on a 15 volt battery"><rect x="70" y="45" width="240" height="110" rx="4" fill="none" stroke="#0E2A4D" stroke-width="2.4"/><line x1="70" y1="45" x2="70" y2="75" stroke="#0E2A4D" stroke-width="2.4"/><line x1="70" y1="125" x2="70" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="58" y1="75" x2="82" y2="75" stroke="#0E2A4D" stroke-width="2.6"/><line x1="63" y1="83" x2="77" y2="83" stroke="#0E2A4D" stroke-width="2.6"/><line x1="70" y1="83" x2="70" y2="125" stroke="#0E2A4D" stroke-width="2.4"/><text x="52" y="100.0" font-size="11" fill="#0E2A4D" font-weight="700" text-anchor="middle">15 V</text><rect x="105" y="38" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="175" y="38" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="245" y="38" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="120" y="148" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="230" y="148" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><text x="128" y="30" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₁ 4 Ω</text><text x="198" y="30" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₂ 4 Ω</text><text x="268" y="30" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₃ 2 Ω</text><text x="143" y="182" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₄ 3 Ω</text><text x="253" y="182" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₅ 2 Ω</text></svg>',
+    par4x5: '<svg viewBox="0 0 380 200" role="img" aria-label="Four 5 ohm resistors in parallel across a 12 volt battery"><rect x="60" y="45" width="260" height="110" rx="4" fill="none" stroke="#0E2A4D" stroke-width="2.4"/><line x1="60" y1="45" x2="60" y2="75" stroke="#0E2A4D" stroke-width="2.4"/><line x1="60" y1="125" x2="60" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="48" y1="75" x2="72" y2="75" stroke="#0E2A4D" stroke-width="2.6"/><line x1="53" y1="83" x2="67" y2="83" stroke="#0E2A4D" stroke-width="2.6"/><line x1="60" y1="83" x2="60" y2="125" stroke="#0E2A4D" stroke-width="2.4"/><text x="42" y="100.0" font-size="11" fill="#0E2A4D" font-weight="700" text-anchor="middle">12 V</text><line x1="120" y1="45" x2="120" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="180" y1="45" x2="180" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="240" y1="45" x2="240" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="300" y1="45" x2="300" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><rect x="113" y="72" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="173" y="72" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="233" y="72" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="293" y="72" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><text x="120" y="64" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">5 Ω</text><text x="180" y="64" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">5 Ω</text><text x="240" y="64" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">5 Ω</text><text x="300" y="64" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">5 Ω</text></svg>',
+    mixed3: '<svg viewBox="0 0 380 210" role="img" aria-label="Mixed circuit: R1 in series with the parallel pair R2 and R3, then R4"><rect x="70" y="45" width="240" height="120" rx="4" fill="none" stroke="#0E2A4D" stroke-width="2.4"/><line x1="70" y1="45" x2="70" y2="75" stroke="#0E2A4D" stroke-width="2.4"/><line x1="70" y1="135" x2="70" y2="165" stroke="#0E2A4D" stroke-width="2.4"/><line x1="58" y1="75" x2="82" y2="75" stroke="#0E2A4D" stroke-width="2.6"/><line x1="63" y1="83" x2="77" y2="83" stroke="#0E2A4D" stroke-width="2.6"/><line x1="70" y1="83" x2="70" y2="135" stroke="#0E2A4D" stroke-width="2.4"/><text x="52" y="105.0" font-size="11" fill="#0E2A4D" font-weight="700" text-anchor="middle">V</text><rect x="115" y="38" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="115" y="158" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><line x1="260" y1="45" x2="260" y2="165" stroke="#0E2A4D" stroke-width="2.4"/><line x1="310" y1="45" x2="310" y2="165" stroke="#0E2A4D" stroke-width="2.4"/><rect x="253" y="82" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="303" y="82" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><text x="138" y="30" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₁ = 3 Ω</text><text x="138" y="196" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₄ = 1 Ω</text><text x="260" y="76" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₂ = 2 Ω</text><text x="310" y="76" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₃ = 2 Ω</text></svg>',
+    series3k: '<svg viewBox="0 0 380 200" role="img" aria-label="Series circuit of 3 kilo ohm, 10 kilo ohm and 5 kilo ohm on 9 volts"><rect x="70" y="45" width="250" height="110" rx="4" fill="none" stroke="#0E2A4D" stroke-width="2.4"/><line x1="70" y1="45" x2="70" y2="75" stroke="#0E2A4D" stroke-width="2.4"/><line x1="70" y1="125" x2="70" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="58" y1="75" x2="82" y2="75" stroke="#0E2A4D" stroke-width="2.6"/><line x1="63" y1="83" x2="77" y2="83" stroke="#0E2A4D" stroke-width="2.6"/><line x1="70" y1="83" x2="70" y2="125" stroke="#0E2A4D" stroke-width="2.4"/><text x="52" y="100.0" font-size="11" fill="#0E2A4D" font-weight="700" text-anchor="middle">9 V</text><rect x="105" y="38" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="105" y="148" width="46" height="14" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><line x1="320" y1="45" x2="320" y2="65" stroke="#0E2A4D" stroke-width="2.4"/><line x1="320" y1="115" x2="320" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><rect x="313" y="65" width="14" height="50" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><text x="128" y="30" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₁ = 3 kΩ</text><text x="128" y="182" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₃ = 5 kΩ</text><text x="320" y="182" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₂ = 10 kΩ</text></svg>',
+    par100_200: '<svg viewBox="0 0 380 200" role="img" aria-label="Resistors of 100 and 200 ohm in parallel on 10 volts"><rect x="60" y="45" width="260" height="110" rx="4" fill="none" stroke="#0E2A4D" stroke-width="2.4"/><line x1="60" y1="45" x2="60" y2="75" stroke="#0E2A4D" stroke-width="2.4"/><line x1="60" y1="125" x2="60" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="48" y1="75" x2="72" y2="75" stroke="#0E2A4D" stroke-width="2.6"/><line x1="53" y1="83" x2="67" y2="83" stroke="#0E2A4D" stroke-width="2.6"/><line x1="60" y1="83" x2="60" y2="125" stroke="#0E2A4D" stroke-width="2.4"/><text x="42" y="100.0" font-size="11" fill="#0E2A4D" font-weight="700" text-anchor="middle">10 V</text><line x1="200" y1="45" x2="200" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><line x1="270" y1="45" x2="270" y2="155" stroke="#0E2A4D" stroke-width="2.4"/><rect x="193" y="72" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><rect x="263" y="72" width="14" height="40" rx="3" fill="#fff" stroke="#B08A2E" stroke-width="2.2"/><text x="200" y="64" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₁ = 100 Ω</text><text x="270" y="64" font-size="11" fill="#B08A2E" font-weight="700" text-anchor="middle">R₂ = 200 Ω</text></svg>'
   };
 
   /* ---------------- problem cards ---------------- */
