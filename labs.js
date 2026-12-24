@@ -232,7 +232,7 @@
       $('#lv-from', mount).textContent = 'n = ' + a;
       $('#lv-to', mount).textContent = 'n = ' + b;
       var Ea = -13.6 / (a * a), Eb = -13.6 / (b * b);
-      var dE = Eb - Ea;
+      var dE = Ea - Eb;   /* downward transition: initial (higher, less negative) minus final */
       var lam = 1240 / dE;
       var col = lam >= 380 && lam <= 750 ? waveColor(lam) : (lam < 380 ? '#6C4FA8' : '#A63A2E');
       var y = function (n) { return 150 - (n === 1 ? 0 : n === 2 ? 45 : n === 3 ? 70 : n === 4 ? 84 : 94); };
@@ -248,7 +248,7 @@
       $('#lv-fig', mount).innerHTML = '<svg viewBox="0 0 260 165" aria-label="Energy levels">' + h + '</svg>' +
         '<div class="swatch" style="background:' + col + '"></div>';
       $('#lv-out', mount).innerHTML =
-        readout('Photon energy', dE.toFixed(2), 'eV') +
+        readout('Photon energy Ei − Ef', dE.toFixed(2), 'eV') +
         readout('Wavelength', lam.toFixed(0), 'nm') +
         readout('Series', series[b], '');
     }
@@ -271,6 +271,7 @@
     ['Force on a charge', 'F = q v B sin θ', 'zero when parallel'],
     ['Force on a wire', 'F = B I L', 'wire perpendicular to the field'],
     ['Capacitance', 'C = Q / V', '1 farad = 1 coulomb per volt'],
+    ['Photon from a transition', 'h f = |Ef − Ei|', 'emission: Ei − Ef · absorption: Ef − Ei'],
     ['Energy in a capacitor', 'U = ½ C V²', 'also ½ Q V'],
     ['Effective values', 'Ieff = 0.707 Imax', 'and Veff = 0.707 Vmax'],
     ['EM spectrum order', 'radio → gamma', 'shorter λ, higher energy']
