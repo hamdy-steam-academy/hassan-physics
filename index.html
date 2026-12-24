@@ -38,6 +38,7 @@
     <button data-tab="ch2">2 · Quiz #2</button>
     <button data-tab="ch3">3 · Circuits &amp; Magnetism</button>
     <button data-tab="ch4">4 · Worksheet #9</button>
+    <button data-tab="labs">Labs &amp; Progress</button>
     <button data-tab="formulas">Formula Sheet</button>
   </div>
 </nav>
@@ -749,6 +750,21 @@
   <div class="quizbox" data-probs="c4p"></div>
 </section>
 
+<!-- ================= LABS ================= -->
+<section class="panel" id="labs">
+  <div class="eyebrow">Hands on</div>
+  <h2 class="sec">Labs &amp; progress</h2>
+  <p class="lead">Move the sliders and watch the physics answer: photons, the photoelectric effect, Ohm's law and the hydrogen levels. Below them is the flashcard deck for the formulas, and your own progress board.</p>
+  <div id="board" class="board"></div>
+  <div class="grid two" style="margin-top:22px">
+    <div id="lab-photon"></div>
+    <div id="lab-pee"></div>
+    <div id="lab-ohm"></div>
+    <div id="lab-levels"></div>
+  </div>
+  <div id="lab-cards" style="margin-top:8px"></div>
+</section>
+
 <!-- ================= FORMULAS ================= -->
 <section class="panel" id="formulas">
   <div class="eyebrow">Everything on one page</div>
@@ -817,5 +833,6 @@
 <div class="toast" id="toast"></div>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="labs.js"></script>
 </body>
 </html>

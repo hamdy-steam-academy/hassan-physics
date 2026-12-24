@@ -216,6 +216,7 @@
       fb.className = 'fb on ' + (ok ? 'good' : 'bad');
       fb.innerHTML = '<span class="t">' + (ok ? 'Correct' : 'Not quite — the answer is ' + letter(q.a)) + '</span>' +
         '<div class="why"><b>Why:</b> ' + esc(q.why) + (q.note ? '<br><br><b>Note:</b> ' + esc(q.note) : '') + '</div>';
+      if (ok && window.HPS) window.HPS.fx();
       var next = $('#next', mount);
       next.style.display = 'inline-flex';
       next.textContent = run.i === run.qs.length - 1 ? 'See results' : 'Next question';
@@ -247,6 +248,7 @@
         p[id] = Math.max(p[id] || 0, pct);
         saveProgress(p);
         updateRings();
+        if (window.HPS) window.HPS.award({ quiz: id, pct: pct });
         toast('Saved: ' + pct + '% on ' + set.title.split('—')[0].trim());
       }
       var msg = pct >= 90 ? 'Excellent — exam ready on this part.' :
