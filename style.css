@@ -312,7 +312,7 @@ footer.site b{color:#fff;font-family:"Playfair Display",serif;font-style:italic;
 .lab-body{display:grid;grid-template-columns:1fr;gap:14px}
 @media(min-width:560px){.lab-body{grid-template-columns:1.1fr 1fr;align-items:center}}
 .lab-fig{background:#FCFAF4;border:1px solid var(--line);border-radius:12px;padding:10px;position:relative;min-height:130px;display:flex;align-items:center;justify-content:center;flex-direction:column}
-.lab-fig svg{width:100%;height:auto;display:block}
+.lab-fig svg{width:100%;height:auto;max-height:150px;display:block}
 .lab-ctl label{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);font-weight:600;margin:10px 0 4px}
 .lab-ctl label b{color:var(--navy)}
 .lab-ctl select{width:100%;padding:8px 10px;border:1px solid var(--line2);border-radius:10px;font:500 13.5px Inter,sans-serif;background:#fff;color:var(--ink)}
