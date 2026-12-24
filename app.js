@@ -95,13 +95,13 @@
     var id = mount.dataset.probs, set = DATA.probs[id];
     if (!set) return;
     var h = '<div class="qtag">' + esc(set.tag) + '</div><h3>' + esc(set.title) + '</h3><p class="qmeta">' + esc(set.sub) + '</p>';
-    h += '<div class="qrow" style="margin-bottom:16px"><button class="btn ghost small" data-reveal-all>Show all model answers</button></div>';
+    h += '<div class="qrow" style="margin-bottom:16px"><button class="btn ghost small" data-reveal-all>Hide all model answers</button></div>';
     set.items.forEach(function (it, i) {
       h += '<div class="prob"><div class="pn">PROBLEM ' + (i + 1) + '</div><h4>' + esc(it.q) + '</h4>';
       if (it.given) h += '<div class="given">' + esc(it.given) + '</div>';
       if (it.fig && FIGS[it.fig]) h += '<figure class="fig">' + FIGS[it.fig] + '</figure>';
-      h += '<button class="btn ghost small" data-reveal>Model answer</button>';
-      h += '<div class="steps"><div style="font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#B08A2E;font-weight:700;margin-bottom:6px">Worked solution</div><ol>';
+      h += '<button class="btn ghost small" data-reveal>Hide model answer</button>';
+      h += '<div class="steps on"><div style="font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#B08A2E;font-weight:700;margin-bottom:6px">Worked solution</div><ol>';
       it.steps.forEach(function (s) { h += '<li>' + esc(s) + '</li>'; });
       h += '</ol><div class="ansline">' + esc(it.ans) + '</div>';
       if (it.note) h += '<div class="note" style="margin-top:12px"><span class="ico">◆</span><div>' + esc(it.note) + '</div></div>';
